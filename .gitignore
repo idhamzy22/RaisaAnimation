@@ -1,0 +1,7 @@
+node_modules/
+out/
+.remotion/
+build/
+raw_audio_mp4/
+.DS_Store
+*.log

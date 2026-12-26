@@ -1,0 +1,32 @@
+{
+  "name": "raisa-animation-gifted-talented",
+  "version": "1.0.0",
+  "description": "Motion graphic 1080p 60fps Psikologi Pendidikan: Gifted & Talented (Anak Berbakat) - Scene 2-5",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "studio": "remotion studio",
+    "build": "remotion bundle",
+    "typecheck": "tsc --noEmit",
+    "render:scene2": "remotion render src/index.ts Scene2 out/Scene2.mp4",
+    "render:scene3": "remotion render src/index.ts Scene3 out/Scene3.mp4",
+    "render:scene4": "remotion render src/index.ts Scene4 out/Scene4.mp4",
+    "render:scene5": "remotion render src/index.ts Scene5 out/Scene5.mp4",
+    "render:all": "remotion render src/index.ts Scenes2To5All out/Scenes2To5All.mp4",
+    "render:full": "remotion render src/index.ts FullVideo out/FullVideo.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "@remotion/google-fonts": "4.0.551",
+    "@remotion/tailwind-v4": "4.0.551",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.551",
+    "tailwindcss": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/web": "^0.0.166",
+    "typescript": "^5.8.2"
+  }
+}
